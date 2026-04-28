@@ -1,0 +1,93 @@
+
+========================================
+     COVID-19 DASHBOARD REPORT
+========================================
+Generated: 2026-04-28 18:56:56
+========================================
+
+COUNTRY STATISTICS:
+========================================
+
+
+Country: Somalia
+   Population: 16,841,795
+   Total Cases: 27,334
+   Total Deaths: 1,361
+   Active Cases: 12,791
+   Recovered: 13,182
+   Cases per Million: 1,623
+   Deaths per Million: 81
+
+
+Country: USA
+   Population: 334,805,269
+   Total Cases: 111,820,082
+   Total Deaths: 1,219,487
+   Active Cases: 786,167
+   Recovered: 109,814,428
+   Cases per Million: 333,985
+   Deaths per Million: 3,642
+
+
+Country: UK
+   Population: 68,497,907
+   Total Cases: 24,910,387
+   Total Deaths: 232,112
+   Active Cases: 0
+   Recovered: 24,678,275
+   Cases per Million: 363,666
+   Deaths per Million: 3,389
+
+
+Country: Kenya
+   Population: 56,215,221
+   Total Cases: 344,130
+   Total Deaths: 5,689
+   Active Cases: 1,132
+   Recovered: 337,309
+   Cases per Million: 6,122
+   Deaths per Million: 101
+
+
+Country: Ethiopia
+   Population: 120,812,698
+   Total Cases: 501,157
+   Total Deaths: 7,574
+   Active Cases: 5,412
+   Recovered: 488,171
+   Cases per Million: 4,148
+   Deaths per Million: 63
+
+
+Country: Nigeria
+   Population: 216,746,934
+   Total Cases: 267,188
+   Total Deaths: 3,155
+   Active Cases: 4,080
+   Recovered: 259,953
+   Cases per Million: 1,233
+   Deaths per Million: 15
+
+
+Country: South Africa
+   Population: 60,756,135
+   Total Cases: 4,076,463
+   Total Deaths: 102,595
+   Active Cases: 61,362
+   Recovered: 3,912,506
+   Cases per Million: 67,095
+   Deaths per Million: 1,689
+
+
+========================================
+GLOBAL SUMMARY
+========================================
+Total Countries: 7
+Total Cases: 141,946,741
+Total Deaths: 1,571,973
+Average Cases: 20,278,106
+Death Rate: 1.11%
+Recovery Rate: 98.28%
+========================================
+END OF REPORT
+========================================
