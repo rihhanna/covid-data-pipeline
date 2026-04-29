@@ -72,7 +72,7 @@ covid-data-pipeline/
 │   └── covid_analysis.ipynb         # Main Jupyter notebook
 │
 ├── README.md                        # Project documentation
-└── requirements.txt                 # Dependencies (optional)
+
 ```
 
 ---
@@ -231,6 +231,4 @@ If you found this project useful:
 
 *Feel free to reach out for collaboration, feedback, or opportunities!*
 ```
-
----
 
